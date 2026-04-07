@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visitor information for Universal Studios Bedford: location, transport, accessibility, and opening hours. Plan your visit to the 2031 theme park.">
+    <title>Visitor Info | Universal Studios Bedford</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', sans-serif; background: #0a0a0f; color: #fff; line-height: 1.6; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 2rem; }
+        .bg-animation { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -2; background: radial-gradient(circle at 20% 30%, #0f0f1a, #050508); animation: slowDrift 18s infinite alternate; }
+        @keyframes slowDrift { 0% { transform: translate(-10%, -10%) scale(1); opacity: 0.4; } 100% { transform: translate(10%, 10%) scale(1.3); opacity: 0.8; } }
+        .skip-link { position: absolute; top: -40px; left: 0; background: #E31C25; color: white; padding: 8px; text-decoration: none; z-index: 1001; }
+        .skip-link:focus { top: 0; }
+        .main-header { background: rgba(10, 10, 15, 0.95); backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid rgba(227,28,37,0.4); }
+        .header-wrapper { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; flex-wrap: wrap; gap: 1rem; }
+        .logo h1 { font-size: 1.4rem; background: linear-gradient(135deg, #fff, #E31C25); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .logo span { color: #E31C25; }
+        .main-nav ul { display: flex; gap: 2rem; list-style: none; }
+        .main-nav a { text-decoration: none; color: #fff; font-weight: 600; transition: 0.2s; }
+        .main-nav a:hover, .main-nav a.active { color: #E31C25; }
+        .btn-priority { background: linear-gradient(95deg, #E31C25, #ff4d4d); padding: 0.7rem 1.8rem; border-radius: 40px; text-decoration: none; font-weight: 700; color: white; transition: 0.2s; }
+        .page-header { text-align: center; padding: 4rem 0; background: linear-gradient(135deg, #E31C25, #8B1A1F); margin-bottom: 3rem; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin: 3rem 0; }
+        .info-card { background: rgba(25, 25, 40, 0.7); backdrop-filter: blur(8px); border-radius: 28px; padding: 2rem; border: 1px solid rgba(227,28,37,0.25); transition: 0.25s; }
+        .info-card:hover { transform: translateY(-6px); border-color: #E31C25; }
+        .info-icon { font-size: 2.8rem; color: #E31C25; margin-bottom: 1.2rem; }
+        .info-card h3 { font-size: 1.6rem; margin-bottom: 1rem; }
+        .badge-light { background: rgba(227,28,37,0.2); display: inline-block; padding: 0.2rem 1rem; border-radius: 30px; font-size: 0.75rem; font-weight: 600; margin-top: 0.8rem; }
+        .opening-grid { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+        .time-slot { background: rgba(0,0,0,0.4); border-radius: 20px; padding: 1rem; flex: 1; min-width: 120px; text-align: center; }
+        .time-slot strong { color: #E31C25; display: block; }
+        #backToTop { position: fixed; bottom: 30px; right: 30px; background: #E31C25; color: white; border: none; border-radius: 50%; width: 50px; height: 50px; font-size: 1.5rem; cursor: pointer; display: none; z-index: 1000; }
+        .main-footer { background: #050508; padding: 3rem 0 1rem; margin-top: 4rem; border-top: 1px solid rgba(227,28,37,0.2); }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-section h4 { color: #E31C25; margin-bottom: 1rem; }
+        .footer-section ul { list-style: none; }
+        .footer-section a { color: #aaa; text-decoration: none; }
+        .footer-section a:hover { color: #E31C25; }
+        .social-links { display: flex; gap: 1rem; font-size: 1.4rem; }
+        .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem; color: #777; }
+        @media (max-width: 768px) { .container { padding: 0 1.2rem; } }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="bg-animation"></div>
+    <header class="main-header"><div class="container"><div class="header-wrapper"><div class="logo"><h1>UNIVERSAL <span>STUDIOS</span> BEDFORD</h1></div><nav class="main-nav"><ul><li><a href="index.html">Home</a></li><li><a href="attractions.html">Attractions</a></li><li><a href="visitor-info.html" class="active">Visitor Info</a></li><li><a href="mailing-list.html">Mailing List</a></li><li><a href="contact.html">Contact & FAQ</a></li></ul></nav><a href="mailing-list.html" class="btn-priority"><i class="fas fa-envelope"></i> Priority List</a></div></div></header>
+
+    <main id="main-content">
+        <section class="page-header"><div class="container"><h1>Visitor Information</h1><p>Your complete guide to location, transport, accessibility & opening hours</p></div></section>
+        <div class="container"><div class="info-grid">
+            <div class="info-card"><div class="info-icon"><i class="fas fa-map-pin"></i></div><h3>📍 Location</h3><p>Bedford Entertainment District, Stewartby, Bedford, MK43 9LY</p><p><strong>Park Area:</strong> 250 acres | <strong>Capacity:</strong> 40,000 daily</p><div class="badge-light"><i class="fas fa-car"></i> Free park & ride from Bedford town centre</div></div>
+            <div class="info-card"><div class="info-icon"><i class="fas fa-train"></i></div><h3>🚆 Transport Options</h3><p><strong>By Rail:</strong> Bedford Station (15 min shuttle) | Direct from London St Pancras (35 min)</p><p><strong>By Car:</strong> M1 North, Exit 13 | 15,000 parking spaces</p><p><strong>By Air:</strong> Luton Airport (30 min) | Heathrow (60 min)</p><div class="badge-light"><i class="fas fa-shuttle-van"></i> Free shuttle every 20 min</div></div>
+            <div class="info-card"><div class="info-icon"><i class="fas fa-wheelchair"></i></div><h3>♿ Accessibility</h3><p>Wheelchair rental, accessible queues, audio description, Braille maps, quiet rooms, service animal areas, hearing loops, sensory retreats.</p><div class="badge-light"><i class="fas fa-head-side-cough"></i> Low-sensory mornings available</div></div>
+            <div class="info-card"><div class="info-icon"><i class="fas fa-clock"></i></div><h3>🕒 Opening Hours</h3><div class="opening-grid"><div class="time-slot"><strong>Spring/Summer</strong><br>9:00 – 22:00</div><div class="time-slot"><strong>Autumn/Winter</strong><br>9:30 – 20:00</div><div class="time-slot"><strong>School Holidays</strong><br>8:30 – 22:00</div></div><div class="badge-light"><i class="fas fa-calendar-alt"></i> Grand opening: March 15, 2031</div></div>
+        </div></div>
+    </main>
+
+    <footer class="main-footer"><div class="container"><div class="footer-content"><div class="footer-section"><h4>Universal Studios Bedford</h4><p>Bedford Entertainment District<br>Bedford, MK43 9LY, UK</p></div><div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="attractions.html">Attractions</a></li><li><a href="visitor-info.html">Visitor Info</a></li><li><a href="mailing-list.html">Mailing List</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-section"><h4>Connect</h4><div class="social-links"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div></div><div class="footer-bottom"><p>&copy; 2025 Universal Studios Bedford. All rights reserved.</p></div></div></footer>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+    <script>
+        const backBtn = document.getElementById('backToTop');
+        window.onscroll = function() { if(document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) { backBtn.style.display = 'block'; } else { backBtn.style.display = 'none'; } };
+        backBtn.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    </script>
+</body>
+</html>
